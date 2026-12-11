@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Pesanan - Shara Photography</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="home-header">
+        <nav class="home-nav">
+            <a href="index.html" class="home-logo">
+                <span class="logo-icon">S</span>
+                SHARA PHOTOGRAPHY
+            </a>
+
+            <div class="home-menu">
+                <a href="index.html">Beranda</a>
+                <a href="index.html#layanan">Layanan</a>
+                <a href="index.html#paket">Paket</a>
+                <a href="booking.html">Booking</a>
+                <a href="pesanan.html">Pesanan</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- DATA PESANAN -->
+    <main>
+        <section class="orders-container">
+
+            <div class="orders-heading">
+                <p class="section-label">BOOKING MANAGEMENT</p>
+                <h1>Data Pemesanan</h1>
+                <p>
+                    Kelola dan pantau daftar pelanggan yang telah
+                    melakukan pemesanan layanan fotografi.
+                </p>
+            </div>
+
+            <!-- INFORMASI JUMLAH -->
+            <div class="orders-summary">
+                <div>
+                    <p>Total Pemesanan</p>
+                    <h2 id="jumlahPesanan">0</h2>
+                </div>
+            </div>
+
+            <!-- PENCARIAN -->
+            <div class="orders-search">
+                <label for="cariPesanan">Cari Pesanan</label>
+                <input
+                    type="text"
+                    id="cariPesanan"
+                    class="search-input"
+                    placeholder="Cari berdasarkan nama pelanggan..."
+                >
+            </div>
+
+            <!-- TABEL -->
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Nama</th>
+                            <th>Telepon</th>
+                            <th>Layanan</th>
+                            <th>Paket</th>
+                            <th>Tanggal</th>
+                            <th>Jam</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="daftarPesanan">
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="home-footer">
+        <h3>SHARA PHOTOGRAPHY</h3>
+        <p>Every Picture Tells a Story.</p>
+        <p>&copy; 2026 Shara Photography. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

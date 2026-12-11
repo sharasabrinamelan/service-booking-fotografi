@@ -1,0 +1,1122 @@
+
+/* ===== GLOBAL ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff;
+    color: #171717;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ===== NAVBAR ===== */
+.home-header,
+header {
+    background: #eeeeee;
+    padding: 20px 6%;
+}
+
+.home-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.home-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #171717;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.logo-icon {
+    background: #171717;
+    color: white;
+    padding: 10px 14px;
+}
+
+.home-menu {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.home-menu a {
+    color: #222;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* ===== HERO ===== */
+.home-hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    padding: 75px 8%;
+}
+
+.hero-label,
+.section-label {
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #777;
+}
+
+.hero-content h1 {
+    font-size: 55px;
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.hero-content h1 span {
+    color: #777;
+}
+
+.hero-description {
+    color: #666;
+    line-height: 1.8;
+    max-width: 480px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.btn-dark,
+.btn-outline,
+.btn-light {
+    display: inline-block;
+    padding: 13px 23px;
+}
+
+.btn-dark {
+    background: #171717;
+    color: white;
+}
+
+.btn-outline {
+    border: 1px solid #171717;
+    color: #171717;
+}
+
+/* ===== ABOUT ===== */
+.home-about {
+    background: #eeeeee;
+    text-align: center;
+    padding: 65px 15%;
+}
+
+.home-about h2,
+.section-heading h2 {
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.home-about > p:last-child {
+    line-height: 1.9;
+    color: #555;
+    max-width: 750px;
+    margin: auto;
+}
+
+/* ===== SERVICES ===== */
+.home-services,
+.home-packages {
+    padding: 75px 7%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading > p:last-child {
+    color: #666;
+    line-height: 1.7;
+}
+
+.service-grid,
+.package-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card,
+.package-card {
+    border: 1px solid #d5d5d5;
+    background: white;
+}
+
+.service-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.service-info {
+    padding: 20px;
+}
+
+.service-info h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.service-info p,
+.package-content > p:not(.package-price) {
+    color: #666;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+/* ===== PACKAGES ===== */
+.package-image img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.package-content {
+    padding: 25px;
+}
+
+.package-content h3 {
+    font-size: 23px;
+}
+
+.package-price {
+    font-size: 25px;
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+.package-content ul {
+    padding-left: 20px;
+    line-height: 2;
+    font-size: 14px;
+}
+
+.featured-package {
+    border: 2px solid #171717;
+}
+
+.package-button {
+    display: block;
+    text-align: center;
+    background: #171717;
+    color: white;
+    padding: 13px;
+    margin-top: 20px;
+}
+
+/* ===== CTA & FOOTER ===== */
+.home-cta {
+    background: #171717;
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.home-cta h2 {
+    font-size: 30px;
+}
+
+.home-cta p {
+    color: #ccc;
+    line-height: 1.7;
+    margin: 15px 0;
+}
+
+.btn-light {
+    background: white;
+    color: #171717;
+}
+
+.home-footer {
+    background: #eeeeee;
+    color: #333;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.home-footer p {
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+/* ===== BOOKING & PESANAN ===== */
+.booking-container {
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 35px;
+    background: white;
+    border: 1px solid #ddd;
+}
+
+.booking-container h2,
+.booking-container h3 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.booking-form label {
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea,
+.search-input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+    background: white;
+}
+
+.booking-form button {
+    background: #171717;
+    color: white;
+    border: none;
+    padding: 14px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 15px;
+}
+
+#pesan {
+    text-align: center;
+    margin: 20px;
+    color: #72563e;
+    font-weight: bold;
+}
+
+
+/* ===== DESAIN BARU HALAMAN PESANAN ===== */
+
+body:has(.orders-container) {
+    background: #f3f3f1;
+}
+
+.orders-container {
+    max-width: 1150px;
+    margin: 55px auto;
+    padding: 0 25px;
+}
+
+.orders-heading {
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+.orders-heading h1 {
+    font-size: 34px;
+    margin: 12px 0;
+    color: #171717;
+}
+
+.orders-heading p:last-child {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.orders-summary {
+    background: #202020;
+    color: white;
+    border-radius: 8px;
+    padding: 25px 30px;
+    margin-bottom: 30px;
+    max-width: 280px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.orders-summary p {
+    color: #cccccc;
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.orders-summary h2 {
+    color: white;
+    font-size: 36px;
+    margin-top: 10px;
+}
+
+.orders-search {
+    background: white;
+    padding: 25px;
+    border-radius: 8px 8px 0 0;
+    margin-top: 25px;
+}
+
+.orders-search label {
+    display: block;
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.orders-search .search-input {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 14px 16px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+    outline: none;
+}
+
+.orders-search .search-input:focus {
+    border-color: #555;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    border-radius: 0 0 8px 8px;
+    padding: 0 25px 25px;
+}
+
+.table-container table {
+    min-width: 900px;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table-container th {
+    background: #eeeeee;
+    color: #222;
+    padding: 16px 12px;
+    font-size: 13px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.table-container td {
+    padding: 15px 12px;
+    border-bottom: 1px solid #eee;
+    font-size: 13px;
+    text-align: center;
+    color: #444;
+}
+
+.table-container tr:hover {
+    background: #f8f8f8;
+}
+
+.table-container td button {
+    padding: 9px 13px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 12px;
+    background: #222;
+    color: white;
+}
+
+.table-container td button:hover {
+    opacity: 0.8;
+}
+
+/* FOOTER */
+body:has(.orders-container) .home-footer {
+    margin-top: 60px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .orders-container {
+        margin: 35px auto;
+        padding: 0 15px;
+    }
+
+    .orders-heading h1 {
+        font-size: 28px;
+    }
+
+    .orders-summary {
+        max-width: 100%;
+    }
+
+    .orders-search {
+        padding: 18px;
+    }
+
+    .table-container {
+        padding: 0 15px 20px;
+    }
+}
+
+
+/* ===== POP-UP EDIT PESANAN ===== */
+
+.modal-edit {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.modal-content {
+    position: relative;
+    background: white;
+    width: 100%;
+    max-width: 550px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 35px;
+    border-radius: 8px;
+    margin: auto;
+}
+
+.modal-content h2 {
+    margin: 12px 0;
+    font-size: 26px;
+}
+
+.modal-description {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.modal-close {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    border: none;
+    background: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+#formEdit {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#formEdit label {
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+#formEdit input,
+#formEdit select {
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    width: 100%;
+    background: white;
+}
+
+.modal-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.modal-buttons button {
+    flex: 1;
+    padding: 13px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-simpan {
+    background: #171717;
+    color: white;
+}
+
+.btn-batal {
+    background: #eeeeee;
+    color: #222;
+}
+
+#pesanEdit {
+    color: #a83232;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.btn-edit {
+    background: #555 !important;
+    color: white;
+}
+
+.btn-hapus {
+    background: #a83232 !important;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    .modal-content {
+        padding: 25px 20px;
+    }
+
+    .modal-buttons {
+        flex-direction: column;
+    }
+}
+
+/* =================================
+   HALAMAN BOOKING
+================================= */
+
+body:has(#bookingForm) {
+    background: #f3f1ed;
+}
+
+/* Area utama */
+body:has(#bookingForm) main {
+    min-height: 75vh;
+    padding: 55px 20px 70px;
+}
+
+/* Kartu form */
+body:has(#bookingForm) .section {
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+}
+
+/* Judul */
+body:has(#bookingForm) .section h2 {
+    color: #29231d;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+/* Deskripsi */
+body:has(#bookingForm) .section-desc {
+    color: #777;
+    font-size: 15px;
+    margin-bottom: 30px;
+    line-height: 1.7;
+}
+
+/* Form */
+body:has(#bookingForm) .booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Label */
+body:has(#bookingForm) .booking-form label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #39332d;
+    margin-top: 8px;
+}
+
+/* Input dan pilihan */
+body:has(#bookingForm) .booking-form input,
+body:has(#bookingForm) .booking-form select {
+    width: 100%;
+    padding: 14px 15px;
+    border: 1px solid #dedbd5;
+    border-radius: 6px;
+    background: #fff;
+    color: #333;
+    font-size: 14px;
+    outline: none;
+    transition: 0.2s;
+}
+
+/* Efek saat input dipilih */
+body:has(#bookingForm) .booking-form input:focus,
+body:has(#bookingForm) .booking-form select:focus {
+    border-color: #69513b;
+    box-shadow: 0 0 0 3px rgba(105, 81, 59, 0.10);
+}
+
+/* Tombol booking */
+body:has(#bookingForm) .booking-form .btn {
+    width: 100%;
+    padding: 15px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 6px;
+    background: #594633;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+body:has(#bookingForm) .booking-form .btn:hover {
+    background: #35291f;
+}
+
+/* Pesan validasi */
+body:has(#bookingForm) #pesan {
+    margin-top: 15px;
+    color: #a83232;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* Footer */
+body:has(#bookingForm) footer {
+    margin-top: 0;
+}
+
+/* Tampilan HP */
+@media (max-width: 600px) {
+    body:has(#bookingForm) main {
+        padding: 30px 15px 45px;
+    }
+
+    body:has(#bookingForm) .section {
+        padding: 25px 20px;
+    }
+
+    body:has(#bookingForm) .section h2 {
+        font-size: 24px;
+    }
+}
+
+
+/* =====================================
+   BERANDA - SHARA PHOTOGRAPHY
+===================================== */
+
+.home-header {
+    background: #fff;
+    padding: 18px 6%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+}
+
+.home-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.home-logo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-decoration: none;
+    color: #29231d;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.logo-icon {
+    background: #29231d;
+    color: white;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+}
+
+.home-menu {
+    display: flex;
+    gap: 30px;
+}
+
+.home-menu a {
+    color: #29231d;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.home-menu a:hover {
+    color: #a18465;
+}
+
+/* HERO */
+
+.home-hero {
+    background: #f3f1ed;
+    padding: 85px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.hero-label,
+.section-label {
+    color: #92785c;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 18px;
+}
+
+.hero-content h1 {
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.15;
+    color: #29231d;
+    margin-bottom: 25px;
+}
+
+.hero-content h1 span {
+    color: #9b8062;
+}
+
+.hero-description {
+    color: #6f6b65;
+    line-height: 1.8;
+    max-width: 480px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn-dark,
+.btn-outline,
+.btn-light {
+    display: inline-block;
+    padding: 14px 25px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-dark {
+    background: #594633;
+    color: white;
+}
+
+.btn-dark:hover {
+    background: #35291f;
+}
+
+.btn-outline {
+    border: 1px solid #594633;
+    color: #594633;
+}
+
+.btn-outline:hover {
+    background: #594633;
+    color: white;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* ABOUT */
+
+.home-about {
+    padding: 85px 15%;
+    text-align: center;
+    background: #fff;
+}
+
+.home-about h2,
+.section-heading h2 {
+    color: #29231d;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.home-about > p:last-child {
+    color: #777;
+    line-height: 1.9;
+    max-width: 750px;
+    margin: auto;
+}
+
+/* SERVICES */
+
+.home-services,
+.home-packages {
+    padding: 80px 7%;
+    background: #f7f5f1;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading > p:last-child {
+    color: #777;
+    line-height: 1.7;
+}
+
+.service-grid,
+.package-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card,
+.package-card {
+    background: white;
+    overflow: hidden;
+    border: 1px solid #e9e5df;
+    transition: 0.3s;
+}
+
+.service-card:hover,
+.package-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.service-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.service-info {
+    padding: 25px;
+}
+
+.service-info h3,
+.package-content h3 {
+    color: #35291f;
+    margin-bottom: 12px;
+}
+
+.service-info p,
+.package-content > p:not(.package-price) {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* PACKAGES */
+
+.home-packages {
+    background: #fff;
+}
+
+.package-image img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.package-content {
+    padding: 25px;
+}
+
+.package-content h3 {
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+.package-price {
+    color: #92785c;
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.package-content ul {
+    padding-left: 20px;
+    margin: 20px 0;
+    color: #666;
+    line-height: 2;
+    font-size: 14px;
+}
+
+.package-button {
+    display: block;
+    text-align: center;
+    background: #594633;
+    color: white;
+    padding: 13px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.package-button:hover {
+    background: #35291f;
+}
+
+.package-card {
+    background: white;
+    overflow: hidden;
+    border: 1px solid #d8d0c5;
+    transition: 0.3s;
+}
+
+.featured-package {
+    border: 1px solid #d8d0c5;
+}
+
+/* CALL TO ACTION */
+
+.home-cta {
+    background: #594633;
+    color: white;
+    padding: 75px 20px;
+    text-align: center;
+}
+
+.home-cta h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.home-cta p {
+    color: #eee5dc;
+    margin-bottom: 28px;
+    line-height: 1.7;
+}
+
+.btn-light {
+    background: white;
+    color: #594633;
+}
+
+.btn-light:hover {
+    background: #e9e1d8;
+}
+
+/* FOOTER */
+
+.home-footer {
+    background: #29231d;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.home-footer h3 {
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.home-footer p {
+    color: #d0c7bd;
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .home-nav {
+        flex-direction: column;
+    }
+
+    .home-menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .home-hero {
+        grid-template-columns: 1fr;
+        padding: 55px 7%;
+    }
+
+    .hero-image img {
+        height: 350px;
+    }
+
+    .home-about {
+        padding: 60px 8%;
+    }
+
+    .service-grid,
+    .package-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-services,
+    .home-packages {
+        padding: 60px 7%;
+    }
+}
+.pilihan-jam {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.pilihan-jam label {
+    padding: 12px;
+    border: 1px solid #d6c5ad;
+    border-radius: 8px;
+    text-align: center;
+    cursor: pointer;
+    background: white;
+}
+
+.pilihan-jam label:has(input:checked) {
+    background: #92785c;
+    color: white;
+    border-color: #92785c;
+}
+
+.pilihan-jam input {
+    display: none;
+}

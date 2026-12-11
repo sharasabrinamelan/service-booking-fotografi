@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking - Shara Photography</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="home-header">
+        <nav class="home-nav">
+            <a href="index.html" class="home-logo">
+                <span class="logo-icon">S</span>
+                SHARA PHOTOGRAPHY
+            </a>
+
+            <div class="home-menu">
+                <a href="index.html">Beranda</a>
+                <a href="index.html#layanan">Layanan</a>
+                <a href="index.html#paket">Paket</a>
+                <a href="booking.html">Booking</a>
+                <a href="pesanan.html">Pesanan</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- FORM BOOKING -->
+    <main>
+        <section class="booking-container">
+
+            <div class="section-heading">
+                <p class="section-label">BOOK YOUR SESSION</p>
+                <h2>Form Pemesanan Fotografi</h2>
+                <p>
+                    Isi informasi berikut untuk menentukan
+                    layanan dan jadwal pemotretanmu.
+                </p>
+            </div>
+
+            <form id="bookingForm" class="booking-form">
+
+                <label for="nama">Nama Pelanggan</label>
+                <input type="text" id="nama"
+                    placeholder="Masukkan nama Anda" required>
+
+                <label for="telepon">Nomor Telepon</label>
+                <input type="tel" id="telepon"
+                    placeholder="Masukkan nomor telepon" required>
+
+                <label for="layanan">Jenis Layanan</label>
+                <select id="layanan" required>
+                    <option value="">-- Pilih Layanan --</option>
+                    <option value="Wedding Photography">Wedding Photography</option>
+                    <option value="Portrait Photography">Portrait Photography</option>
+                    <option value="Event Photography">Event Photography</option>
+                </select>
+
+                <label for="paket">Paket Fotografi</label>
+                <select id="paket" required>
+                    <option value="">-- Pilih Paket --</option>
+                    <option value="Basic">Basic - Rp250.000</option>
+                    <option value="Standard">Standard - Rp500.000</option>
+                    <option value="Premium">Premium - Rp850.000</option>
+                </select>
+
+                <label for="tanggal">Tanggal Pemotretan</label>
+                <input type="date" id="tanggal" required>
+
+                <label for="jam">Jam Pemotretan</label>
+                <select id="jam" name="jam" required>
+                    <option value="">-- Pilih Jam --</option>
+                    <option value="08:00">08.00 WIB</option>
+                    <option value="09:00">09.00 WIB</option>
+                    <option value="10:00">10.00 WIB</option>
+                    <option value="11:00">11.00 WIB</option>
+                    <option value="12:00">12.00 WIB</option>
+                    <option value="13:00">13.00 WIB</option>
+                    <option value="14:00">14.00 WIB</option>
+                    <option value="15:00">15.00 WIB</option>
+                    <option value="16:00">16.00 WIB</option>
+                    <option value="17:00">17.00 WIB</option>
+                    <option value="18:00">18.00 WIB</option>
+                    <option value="19:00">19.00 WIB</option>
+                    <option value="20:00">20.00 WIB</option>
+                </select>
+
+                <button type="submit" class="btn">
+                    Kirim Pemesanan
+                </button>
+
+            </form>
+
+            <p id="pesan"></p>
+
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="home-footer">
+        <h3>SHARA PHOTOGRAPHY</h3>
+        <p>Every Picture Tells a Story.</p>
+        <p>&copy; 2026 Shara Photography. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
